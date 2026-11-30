@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0645-set-mismatch](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0645-set-mismatch) |
 | [0994-rotting-oranges](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Two Pointers
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0088-merge-sorted-array) |
+| [0645-set-mismatch](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0645-set-mismatch) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 ## Hash Table
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0133-clone-graph) |
+| [0645-set-mismatch](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0645-set-mismatch) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 ## String
@@ -323,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0090-subsets-ii) |
+| [0645-set-mismatch](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0645-set-mismatch) |
 ## Union-Find
 |  |
 | ------- |
