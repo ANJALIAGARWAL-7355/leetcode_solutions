@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0141-linked-list-cycle) |
+| [0151-reverse-words-in-a-string](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Greedy
 |  |
 | ------- |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0038-count-and-say) |
 | [0072-edit-distance](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0072-edit-distance) |
 | [0131-palindrome-partitioning](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0131-palindrome-partitioning) |
+| [0151-reverse-words-in-a-string](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0151-reverse-words-in-a-string) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 ## Backtracking
 |  |
