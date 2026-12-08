@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0229-majority-element-ii](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0229-majority-element-ii) |
 | [0645-set-mismatch](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0645-set-mismatch) |
 | [0994-rotting-oranges](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0088-merge-sorted-array) |
+| [0229-majority-element-ii](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0229-majority-element-ii) |
 | [0645-set-mismatch](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0645-set-mismatch) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0146-lru-cache) |
+| [0229-majority-element-ii](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0229-majority-element-ii) |
 | [0645-set-mismatch](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0645-set-mismatch) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -359,4 +362,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0146-lru-cache) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/ANJALIAGARWAL-7355/leetcode_solutions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
